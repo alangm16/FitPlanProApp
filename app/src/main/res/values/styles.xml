@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="MyFloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="borderWidth">0dp</item>
+    </style>
+
+    <style name="NoBorderFAB" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="borderWidth">0dp</item>  <!-- Elimina el borde -->
+        <item name="elevation">0dp</item>    <!-- Elimina la elevación (sombra) -->
+        <item name="hoveredFocusedTranslationZ">0dp</item>   <!-- Elimina la elevación en estado enfocado/hover -->
+        <item name="pressedTranslationZ">0dp</item>   <!-- Elimina la elevación en estado presionado -->
+    </style>
+
+    <style name="YellowRatingBar" parent="@style/Widget.AppCompat.RatingBar">
+        <item name="android:progressTint">@color/amarillo</item>
+        <item name="android:progressBackgroundTint">@color/amarilloLight</item>
+    </style>
+
+</resources>
