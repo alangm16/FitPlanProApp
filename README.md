@@ -30,7 +30,7 @@ Although the project is still in an early stage, it already includes loading scr
 
 1. Clone the repository:
 
-git clone https://github.com/your-username/FitPlanProApp.git
+git clone https://github.com/alangm16/FitPlanProApp.git
 Open the project in Android Studio.
 
 Wait for Gradle to sync all dependencies.
